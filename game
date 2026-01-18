@@ -1,0 +1,17 @@
+import random
+
+print("Welcome to game\nStart game")
+secret = random.randint(1, 20)
+tries = 0
+while tries < 3:
+    number = int(input())
+    if number < secret:
+        print("на горе")
+    elif number > secret:
+        print("на долу")
+    elif number == secret:
+        print("You won!")
+        break
+    tries += 1
+else:
+    print("You lost!")
